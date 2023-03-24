@@ -5,4 +5,4 @@
 * **/filter toggle** - RandomPackage.filter.toggle
 
 ## Showcase
-https://www.youtube.com/watch?v=eB4ypZ1hbFk
+[![YouTube Video](https://img.youtube.com/vi/eB4ypZ1hbFk/hqdefault.jpg)](https://youtu.be/eB4ypZ1hbFk)
