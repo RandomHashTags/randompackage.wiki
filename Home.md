@@ -1,3 +1,5 @@
+![](https://imgur.com/hsfvuxj.png)
+
 Welcome to the randompackage wiki!
 
 # Features
