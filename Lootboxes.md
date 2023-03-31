@@ -2,6 +2,7 @@
 
 ## Configuration
 `priority` is the number that organizes the loot boxes in ascending order.
+
 `available for` is measured in seconds. Default is 259200 (3 days)
 ### GUI
 `C` = Background item with the countdown amount
